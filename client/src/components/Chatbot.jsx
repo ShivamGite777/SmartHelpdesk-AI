@@ -24,7 +24,7 @@ function Chatbot() {
     setMessage("");
 
     try {
-      const res = await axios.post("http://localhost:5000/api/chatbot/message", {
+      const res = await axios.post("https://smarthelpdesk-ai-1.onrender.com/api/chatbot/message", {
         message: currentMessage,
         unresolved,
         userEmail,
